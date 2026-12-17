@@ -540,9 +540,8 @@
         <p>
           <strong>CometFling: Space Orbit Game</strong> does not require you to create an account with ArcSignal Games,
           and we do not operate custom developer servers that collect your name, home address, or phone number.
-          Certain core features—advertising, in-app purchases, optional cloud saves/leaderboards, and offline game
-          saves—rely
-          on the trusted Google services and on-device storage summarized below.
+          Certain core features—advertising, in-app purchases, optional cloud saves/leaderboards, gameplay analytics,
+          and offline game saves—rely on the trusted Google services and on-device storage summarized below.
         </p>
 
         <div class="sdk-grid">
@@ -560,6 +559,11 @@
             <h3>Google Play Games Services</h3>
             <p>Optional sign-in for cloud saves, daily/all-time leaderboards, and achievements linked to your Play Games
               profile.</p>
+          </article>
+          <article class="sdk-item">
+            <h3>Google Analytics for Firebase</h3>
+            <p>Measures gameplay sessions, progression, and feature usage using app-instance identifiers while respecting
+              UMP Consent Mode settings.</p>
           </article>
           <article class="sdk-item">
             <h3>Local Device Storage</h3>
@@ -662,6 +666,33 @@
           </li>
         </ul>
 
+        <h3>Google Analytics for Firebase (Gameplay &amp; App Analytics)</h3>
+        <p>
+          We use <strong>Google Analytics for Firebase</strong> to understand how players experience
+          <strong>CometFling: Space Orbit Game</strong>, tune difficulty and zone balance, and improve app stability.
+        </p>
+        <ul>
+          <li>
+            <strong>Data Firebase Analytics may process:</strong> Firebase app-instance identifier
+            (<code>app_instance_id</code>), app opens and session duration, gameplay interaction events (runs started
+            and finished, zones reached, perks picked, cosmetics/upgrades unlocked, ad and purchase completion events),
+            basic device metrics (device model, Android OS version, app version, screen metrics, language), and
+            approximate coarse location (city/region/country) inferred from IP address (Google Analytics does not log or
+            expose raw IP addresses to ArcSignal Games).
+          </li>
+          <li>
+            <strong>Consent Mode Integration (UMP):</strong> On Android, Firebase Analytics receives Consent Mode v2
+            signals synchronized from your Google UMP consent choices (such as <code>analytics_storage</code>,
+            <code>ad_storage</code>, <code>ad_user_data</code>, and <code>ad_personalization</code>) so analytics
+            measurement and ad personalization respect applicable regional laws.
+          </li>
+          <li>
+            <strong>More details:</strong> Review <a href="https://firebase.google.com/support/privacy" target="_blank"
+              rel="noopener noreferrer">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy"
+              target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+          </li>
+        </ul>
+
         <h3>Local Device Storage</h3>
         <p>
           To let you play offline and preserve your preferences across sessions, <strong>CometFling: Space Orbit
@@ -677,9 +708,8 @@
 
         <!--
           REMINDER FOR DEVELOPER (ArcSignal Games):
-          CometFling v0.1 does not include Firebase Analytics or Firebase Crashlytics.
-          If you integrate Firebase Analytics, Crashlytics, or any other analytics/crash SDK in a future update,
-          add a clear disclosure section here BEFORE releasing that update on Google Play.
+          CometFling v0.3 includes Google Analytics for Firebase, but does NOT yet include Firebase Crashlytics.
+          If you integrate Firebase Crashlytics or another crash/diagnostics SDK later, add a disclosure here BEFORE releasing that update.
         -->
       </section>
 
@@ -694,6 +724,8 @@
             Games.</li>
           <li>Display, cap frequency, measure performance, and prevent fraud for AdMob ads while respecting regional UMP
             consent settings.</li>
+          <li>Measure aggregated gameplay balance, zone progression, session health, and feature adoption using Firebase
+            Analytics.</li>
           <li>Respond to support or privacy inquiries when you email us directly.</li>
         </ul>
 
@@ -726,9 +758,10 @@
               Permissions</a>.
           </li>
           <li>
-            <strong>Reset or delete your Advertising ID:</strong> Open Android <em>Settings &gt; Privacy</em> (or
-            <em>Settings &gt; Google</em>) <em>&gt; Ads</em>
-            to reset your Advertising ID or delete it entirely.
+            <strong>Reset Analytics &amp; Advertising ID:</strong> Clearing app storage or reinstalling the game resets
+            your local Firebase app-instance identifier, and you can reset or delete your Android Advertising ID in
+            Android <em>Settings &gt; Privacy</em> (or <em>Settings &gt; Google</em>) <em>&gt; Ads</em>. Aggregated
+            Firebase Analytics event data expires automatically according to Firebase retention schedules.
           </li>
           <li>
             <strong>Request deletion help via email:</strong> If you contact us by email, we keep your email address and
@@ -761,11 +794,9 @@
       <section id="rights" class="policy-card" aria-labelledby="rights-heading">
         <h2 id="rights-heading">6. International Transfers &amp; Regional Privacy Rights</h2>
         <p>
-          Because Google's advertising, billing, and Play Games infrastructure operates globally, technical and service
-          data
-          processed by Google SDKs may be transferred to and processed on servers outside your country of residence,
-          subject
-          to Google's international data transfer safeguards.
+          Because Google's advertising, analytics, billing, and Play Games infrastructure operates globally, technical and
+          service data processed by Google SDKs may be transferred to and processed on servers outside your country of
+          residence, subject to Google's international data transfer safeguards.
         </p>
         <p>
           Depending on where you live (including the EEA, UK, Switzerland, or US states such as California), you may
@@ -782,8 +813,7 @@
         <h2 id="changes-heading">7. Changes to This Privacy Policy</h2>
         <p>
           We may update this Privacy Policy if we add new gameplay features, integrate additional third-party SDKs (such
-          as analytics
-          or crash-reporting tools in a future release), or need to reflect legal updates. When we make changes, we will
+          as crash-reporting tools in a future release), or need to reflect legal updates. When we make changes, we will
           update the
           "Effective Date" at the top of this page.
         </p>
