@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1026">
+  <meta name="description"
+    content="Privacy Policy for CometFling: Space Orbit Game by ArcSignal Games (com.arcsignalgames.cometfling).">
+  <title>Privacy Policy — CometFling: Space Orbit Game | ArcSignal Games</title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1026'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%234BE1FF' stroke-opacity='.45' stroke-width='1.5' stroke-dasharray='3 3'/%3E%3Cpath d='M25 7.5C20 8.2 15 11.4 11.5 16.5 15.5 14.5 19.6 12.1 25 7.5Z' fill='%234BE1FF'/%3E%3Ccircle cx='11.5' cy='17.5' r='4' fill='%23F5B942' stroke='%234BE1FF' stroke-width='1.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
+  <style>
+    :root {
+      --bg-deep: #0B1026;
+      --bg-surface: rgba(14, 22, 52, 0.84);
+      --bg-surface-strong: rgba(18, 28, 66, 0.94);
+      --bg-pill: rgba(75, 225, 255, 0.1);
+      --text-primary: #EDF4FF;
+      --text-secondary: #B8C9EA;
+      --text-muted: #93A7D1;
+      --cyan: #4BE1FF;
+      --blue: #2B7FFF;
+      --emerald: #2ED47A;
+      --amber: #F5B942;
+      --border-subtle: rgba(75, 225, 255, 0.24);
+      --border-strong: rgba(75, 225, 255, 0.48);
+      --font-display: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --radius-lg: 1.125rem;
+      --radius-md: 0.75rem;
+      --radius-pill: 1rem;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100vh;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(43, 127, 255, 0.22), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 90% 18%, rgba(75, 225, 255, 0.14), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(46, 212, 122, 0.08), transparent 65%),
+        linear-gradient(rgba(75, 225, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(75, 225, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 3rem 3rem, 3rem 3rem;
+      background-attachment: scroll;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      padding: 0.65rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: var(--cyan);
+      color: #061024;
+      font-family: var(--font-display);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 3px;
+    }
+
+    .page-shell {
+      max-inline-size: 56rem;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      padding-block: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .hero-card {
+      position: relative;
+      padding: clamp(1.25rem, 3.5vw, 2.25rem);
+      margin-block-end: 1.5rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(20, 32, 74, 0.92), rgba(11, 16, 38, 0.92));
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        0 18px 48px rgba(4, 8, 24, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      margin-block-end: 1rem;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 3rem;
+      block-size: 3rem;
+      flex-shrink: 0;
+      border-radius: var(--radius-md);
+      background: radial-gradient(circle at 35% 35%, rgba(75, 225, 255, 0.25), rgba(43, 127, 255, 0.18));
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 0 22px rgba(75, 225, 255, 0.22);
+    }
+
+    .brand-kicker {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .pkg-id {
+      display: inline-block;
+      margin-block-start: 0.2rem;
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      overflow-wrap: anywhere;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 1.3rem + 1.8vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      color: #FFFFFF;
+      text-wrap: balance;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 1.05rem + 0.65vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      text-wrap: balance;
+    }
+
+    h3 {
+      margin: 1.35rem 0 0.5rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.02rem, 0.98rem + 0.25vw, 1.15rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+      text-wrap: balance;
+    }
+
+    p,
+    li {
+      max-inline-size: 65ch;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    p:last-child {
+      margin-block-end: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 1rem;
+      padding-inline-start: 1.35rem;
+    }
+
+    li {
+      margin-block-end: 0.5rem;
+    }
+
+    li:last-child {
+      margin-block-end: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.12em 0.38em;
+      border-radius: 0.35rem;
+      background: rgba(75, 225, 255, 0.1);
+      color: var(--cyan);
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: #9EEFFF;
+    }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-block-start: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-pill);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .badge--emerald {
+      background: rgba(46, 212, 122, 0.12);
+      border-color: rgba(46, 212, 122, 0.38);
+      color: #9DF2C2;
+    }
+
+    .badge--amber {
+      background: rgba(245, 185, 66, 0.12);
+      border-color: rgba(245, 185, 66, 0.38);
+      color: #FDE09E;
+    }
+
+    .toc-nav {
+      margin-block-end: 1.5rem;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .toc-title {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.85rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      max-inline-size: none;
+    }
+
+    .toc-list li {
+      margin: 0;
+      max-inline-size: none;
+    }
+
+    .toc-list a {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-md);
+      background: rgba(43, 127, 255, 0.12);
+      border: 1px solid rgba(75, 225, 255, 0.18);
+      font-size: 0.88rem;
+      text-decoration: none;
+    }
+
+    .toc-list a:hover {
+      background: rgba(75, 225, 255, 0.16);
+      border-color: var(--border-strong);
+    }
+
+    .policy-card {
+      padding: clamp(1.2rem, 3vw, 1.85rem);
+      margin-block-end: 1.25rem;
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      box-shadow:
+        0 10px 30px rgba(4, 8, 24, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .sdk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+      gap: 0.9rem;
+      margin-block: 1rem 0.25rem;
+    }
+
+    .sdk-item {
+      padding: 0.95rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface-strong);
+      border: 1px solid rgba(75, 225, 255, 0.22);
+    }
+
+    .sdk-item h3 {
+      margin: 0 0 0.4rem;
+      font-size: 0.96rem;
+      color: var(--cyan);
+    }
+
+    .sdk-item p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .callout {
+      margin-block: 1rem;
+      padding: 0.95rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: rgba(46, 212, 122, 0.1);
+      border: 1px solid rgba(46, 212, 122, 0.35);
+      border-inline-start: 4px solid var(--emerald);
+    }
+
+    .callout--amber {
+      background: rgba(245, 185, 66, 0.1);
+      border-color: rgba(245, 185, 66, 0.35);
+      border-inline-start-color: var(--amber);
+    }
+
+    .callout p {
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      padding: 1.1rem 1.25rem;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(43, 127, 255, 0.16), rgba(75, 225, 255, 0.08));
+      border: 1px solid var(--border-strong);
+    }
+
+    .contact-box dl {
+      margin: 0;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.75rem;
+      align-items: baseline;
+    }
+
+    .contact-row dt {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      min-inline-size: 8.5rem;
+    }
+
+    .contact-row dd {
+      margin: 0;
+      color: var(--text-primary);
+      overflow-wrap: anywhere;
+    }
+
+    .site-footer {
+      margin-block-start: 1.75rem;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid var(--border-subtle);
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer p {
+      margin-inline: auto;
+      color: var(--text-muted);
+    }
+
+    @media (forced-colors: active) {
+
+      .hero-card,
+      .toc-nav,
+      .policy-card,
+      .sdk-item,
+      .callout,
+      .contact-box,
+      .badge {
+        border: 1px solid CanvasText;
+        background: Canvas;
+        box-shadow: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111827;
+      }
+
+      .hero-card,
+      .toc-nav,
+      .policy-card,
+      .sdk-item,
+      .callout,
+      .contact-box {
+        background: #FFFFFF;
+        color: #111827;
+        border: 1px solid #CBD5E1;
+        box-shadow: none;
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      li,
+      strong,
+      .badge,
+      .contact-row dd {
+        color: #111827;
+      }
+
+      a {
+        color: #0369A1;
+      }
+
+      .toc-nav,
+      .skip-link {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="page-shell">
+    <header class="hero-card">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="12" stroke="#4BE1FF" stroke-opacity="0.45" stroke-width="1.5"
+              stroke-dasharray="3 3" />
+            <path d="M25.5 7.5C20.5 8.2 15.2 11.4 11.5 16.5C15.5 14.5 19.6 12.1 25.5 7.5Z" fill="#4BE1FF" />
+            <circle cx="11.5" cy="17.5" r="4.2" fill="#F5B942" stroke="#4BE1FF" stroke-width="1.4" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-kicker">ArcSignal Games</p>
+          <span class="pkg-id">com.arcsignalgames.cometfling</span>
+        </div>
+      </div>
+
+      <h1>Privacy Policy for CometFling: Space Orbit Game</h1>
+      <p>
+        This Privacy Policy explains how <strong>ArcSignal Games</strong> ("we", "our", or "us") handles
+        information when you play <strong>CometFling: Space Orbit Game</strong> on Android devices.
+      </p>
+
+      <div class="meta-badges">
+        <span class="badge badge--emerald">Effective Date: December 17, 2026</span>
+        <span class="badge">Platform: Android (Google Play)</span>
+        <span class="badge badge--amber">No Direct Account Registration Required</span>
+      </div>
+    </header>
+
+    <nav class="toc-nav" aria-label="Privacy policy sections">
+      <p class="toc-title">Quick Navigation</p>
+      <ul class="toc-list">
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#sdks">Data &amp; SDKs</a></li>
+        <li><a href="#usage">How Data Is Used</a></li>
+        <li><a href="#retention">Retention &amp; Deletion</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#rights">Regional Rights</a></li>
+        <li><a href="#changes">Policy Updates</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content">
+      <section id="summary" class="policy-card" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">1. Summary at a Glance</h2>
+        <p>
+          <strong>CometFling: Space Orbit Game</strong> does not require you to create an account with ArcSignal Games,
+          and we do not operate custom developer servers that collect your name, home address, or phone number.
+          Certain core features—advertising, in-app purchases, optional cloud saves/leaderboards, and offline game
+          saves—rely
+          on the trusted Google services and on-device storage summarized below.
+        </p>
+
+        <div class="sdk-grid">
+          <article class="sdk-item">
+            <h3>Google AdMob &amp; UMP</h3>
+            <p>Shows optional rewarded ads and between-run ads. Uses Advertising ID, device info, diagnostics, and
+              consent preferences.</p>
+          </article>
+          <article class="sdk-item">
+            <h3>Google Play Billing</h3>
+            <p>Processes optional in-app purchases securely via Google Play. We never see or store payment card details.
+            </p>
+          </article>
+          <article class="sdk-item">
+            <h3>Google Play Games Services</h3>
+            <p>Optional sign-in for cloud saves, daily/all-time leaderboards, and achievements linked to your Play Games
+              profile.</p>
+          </article>
+          <article class="sdk-item">
+            <h3>Local Device Storage</h3>
+            <p>Saves offline high scores, unlocked cosmetics, upgrades, and audio/haptics settings locally on your
+              device.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sdks" class="policy-card" aria-labelledby="sdks-heading">
+        <h2 id="sdks-heading">2. Information Processed &amp; Third-Party SDKs</h2>
+
+        <h3>Google AdMob (Advertising &amp; Consent Management)</h3>
+        <p>
+          We use <strong>Google AdMob</strong> (including the Google Mobile Ads SDK) to serve optional rewarded video
+          ads
+          (for example, continuing a run or claiming bonus in-game gems) and periodic interstitial ads between eligible
+          runs,
+          unless you purchase ad removal.
+        </p>
+        <ul>
+          <li>
+            <strong>Data AdMob may collect or process:</strong> Your Android Advertising ID (<code>AD_ID</code>), IP
+            address
+            (used to infer approximate country/region and prevent ad fraud), device and app identifiers, basic device
+            characteristics (model, OS version, language, screen metrics), app performance diagnostics (crash/latency
+            metrics
+            tied to ad loading), and ad interaction data (impressions, views, and clicks) for ad delivery, frequency
+            capping,
+            measurement, and fraud prevention.
+          </li>
+          <li>
+            <strong>Consent in EEA, UK, and Switzerland (Google UMP):</strong> Before loading ads in regions requiring
+            consent
+            under GDPR or similar laws, the Google User Messaging Platform (UMP) presents a consent notice allowing you
+            to
+            choose whether to receive personalized ads or non-personalized ads and manage your ad privacy choices.
+          </li>
+          <li>
+            <strong>Opt-out &amp; Google Links:</strong> You can reset or delete your Android Advertising ID at any time
+            in
+            your Android settings (usually under <em>Settings &gt; Google &gt; Ads</em> or <em>Settings &gt; Privacy
+              &gt; Ads</em>).
+            Learn more in <a href="https://policies.google.com/privacy" target="_blank"
+              rel="noopener noreferrer">Google's Privacy Policy</a>
+            and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How
+              Google Uses Information in Advertising</a>.
+          </li>
+        </ul>
+
+        <h3>Google Play Billing (In-App Purchases)</h3>
+        <p>
+          Optional one-time upgrades and virtual gem packs in <strong>CometFling: Space Orbit Game</strong> are
+          processed
+          exclusively through <strong>Google Play Billing</strong>.
+        </p>
+        <ul>
+          <li>
+            Google Play handles payment authorization, receipts, tax calculation, and purchase restoration using your
+            Google Account.
+          </li>
+          <li>
+            The app receives only non-sensitive purchase confirmation tokens/product status needed to unlock your
+            digital items
+            (such as Starter Pack, Remove Ads, Double Gems, or Gem Packs).
+          </li>
+          <li>
+            <strong>ArcSignal Games does not collect, receive, process, or store your payment card numbers, bank
+              details, or billing address.</strong>
+            Review <a
+              href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice"
+              target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a> for details.
+          </li>
+        </ul>
+
+        <h3>Google Play Games Services (GPGS)</h3>
+        <p>
+          You may optionally connect your <strong>Google Play Games</strong> profile to enable cloud saved progress,
+          compete on
+          all-time and daily run leaderboards, and unlock Play Games achievements.
+        </p>
+        <ul>
+          <li>
+            <strong>Data accessed via GPGS:</strong> Your Play Games Player ID and public profile display name/avatar,
+            achievement progress, leaderboard scores submitted by the game, and cloud save game files (Snapshots)
+            containing
+            your game progression (score records, unlocked skins/trails, upgrades, and gem balance).
+          </li>
+          <li>
+            <strong>Optional usage:</strong> You can play the game offline or skip Play Games sign-in; your progress
+            will still
+            be saved locally on your device.
+          </li>
+          <li>
+            <strong>Management &amp; deletion:</strong> You can view, revoke access to, or delete your Play Games
+            profile and
+            cloud save data through the Google Play Games app or your Google Account settings, as described in
+            <a href="https://support.google.com/googleplay/answer/9140425" target="_blank"
+              rel="noopener noreferrer">Google Play Games Privacy &amp; Data Deletion Help</a>.
+          </li>
+        </ul>
+
+        <h3>Local Device Storage</h3>
+        <p>
+          To let you play offline and preserve your preferences across sessions, <strong>CometFling: Space Orbit
+            Game</strong>
+          stores gameplay state (high scores, daily run history, missions, unlocked items, gem balance) and settings
+          (sound,
+          music, haptics, and reduced visual effects) locally on your device via standard Android app storage / WebView
+          local storage.
+          Depending on your Android device backup settings, Android's built-in backup service may also back up app
+          preferences to
+          your personal Google Drive backup.
+        </p>
+
+        <!--
+          REMINDER FOR DEVELOPER (ArcSignal Games):
+          CometFling v0.1 does not include Firebase Analytics or Firebase Crashlytics.
+          If you integrate Firebase Analytics, Crashlytics, or any other analytics/crash SDK in a future update,
+          add a clear disclosure section here BEFORE releasing that update on Google Play.
+        -->
+      </section>
+
+      <section id="usage" class="policy-card" aria-labelledby="usage-heading">
+        <h2 id="usage-heading">3. How Information Is Used &amp; Shared</h2>
+        <p>Information processed by the SDKs above is used strictly to:</p>
+        <ul>
+          <li>Operate core gameplay, save your progression, and remember audio, haptic, and accessibility preferences.
+          </li>
+          <li>Verify and restore optional in-app purchases made through Google Play.</li>
+          <li>Sync cloud saves, post scores to leaderboards, and grant achievements when you sign in with Google Play
+            Games.</li>
+          <li>Display, cap frequency, measure performance, and prevent fraud for AdMob ads while respecting regional UMP
+            consent settings.</li>
+          <li>Respond to support or privacy inquiries when you email us directly.</li>
+        </ul>
+
+        <div class="callout">
+          <p>
+            <strong>No Selling of Personal Data:</strong> ArcSignal Games does not sell your personal information to
+            data brokers
+            or third parties. Data is shared only with Google service providers operating the SDKs described in Section
+            2, or
+            where required by applicable law.
+          </p>
+        </div>
+      </section>
+
+      <section id="retention" class="policy-card" aria-labelledby="retention-heading">
+        <h2 id="retention-heading">4. Data Retention &amp; Deletion Instructions</h2>
+        <p>You control your gameplay and ad data and can remove it using the options below:</p>
+        <ul>
+          <li>
+            <strong>Delete local save data:</strong> Open your Android device <em>Settings &gt; Apps &gt; CometFling:
+              Space Orbit Game &gt; Storage &gt; Clear storage</em>,
+            or uninstall the application from your device.
+          </li>
+          <li>
+            <strong>Delete Google Play Games cloud data:</strong> Open the <strong>Google Play Games</strong> app, go to
+            <em>Settings &gt; Your data &gt; Delete Play Games account &amp; data</em> (where you can remove data for
+            individual
+            games or your entire Play Games profile), or revoke connected permissions in your
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account
+              Permissions</a>.
+          </li>
+          <li>
+            <strong>Reset or delete your Advertising ID:</strong> Open Android <em>Settings &gt; Privacy</em> (or
+            <em>Settings &gt; Google</em>) <em>&gt; Ads</em>
+            to reset your Advertising ID or delete it entirely.
+          </li>
+          <li>
+            <strong>Request deletion help via email:</strong> If you contact us by email, we keep your email address and
+            inquiry
+            only as long as needed to resolve your support or privacy request and delete it afterward unless retention
+            is legally required.
+            See Section 8 to contact us for assistance deleting any data linked to your support requests.
+          </li>
+        </ul>
+      </section>
+
+      <section id="children" class="policy-card" aria-labelledby="children-heading">
+        <h2 id="children-heading">5. Children's Privacy</h2>
+        <p>
+          <strong>CometFling: Space Orbit Game</strong> is a general-audience arcade game and is not directed at
+          children under
+          the age of 13 (or the minimum digital consent age required in your country, such as 13 to 16 in the EEA/UK).
+          We do not
+          knowingly collect personal information from children.
+        </p>
+        <p>
+          If you are a parent or guardian and believe a child has provided personal information to us (for example, via
+          a support email)
+          or accessed features without required consent, please contact us using the email in Section 8 so we can
+          promptly review and
+          delete any data within our control.
+        </p>
+      </section>
+
+      <section id="rights" class="policy-card" aria-labelledby="rights-heading">
+        <h2 id="rights-heading">6. International Transfers &amp; Regional Privacy Rights</h2>
+        <p>
+          Because Google's advertising, billing, and Play Games infrastructure operates globally, technical and service
+          data
+          processed by Google SDKs may be transferred to and processed on servers outside your country of residence,
+          subject
+          to Google's international data transfer safeguards.
+        </p>
+        <p>
+          Depending on where you live (including the EEA, UK, Switzerland, or US states such as California), you may
+          have rights
+          to access, correct, delete, restrict, or withdraw consent regarding personal data processed about you. You can
+          exercise
+          advertising and Play Games controls directly through UMP consent prompts, Android settings, and Google Account
+          settings,
+          or email us for assistance.
+        </p>
+      </section>
+
+      <section id="changes" class="policy-card" aria-labelledby="changes-heading">
+        <h2 id="changes-heading">7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy if we add new gameplay features, integrate additional third-party SDKs (such
+          as analytics
+          or crash-reporting tools in a future release), or need to reflect legal updates. When we make changes, we will
+          update the
+          "Effective Date" at the top of this page.
+        </p>
+      </section>
+
+      <section id="contact" class="policy-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">8. Contact &amp; Data Deletion Requests</h2>
+        <p>
+          If you have any questions about this Privacy Policy, need help exercising your privacy rights, or want
+          assistance
+          deleting data associated with <strong>CometFling: Space Orbit Game</strong>, please contact us:
+        </p>
+
+        <div class="contact-box">
+          <dl>
+            <div class="contact-row">
+              <dt>Developer</dt>
+              <dd>ArcSignal Games</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Application</dt>
+              <dd>CometFling: Space Orbit Game (<code>com.arcsignalgames.cometfling</code>)</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Support Email</dt>
+              <dd><a href="mailto:arcsignalgames@gmail.com">arcsignalgames@gmail.com</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 ArcSignal Games &middot; CometFling: Space Orbit Game</p>
+    </footer>
+  </div>
+</body>
+
+</html>
