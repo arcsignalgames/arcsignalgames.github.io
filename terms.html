@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1026">
+  <meta name="description" content="Terms of Service for CometFling: Space Orbit Game by ArcSignal Games (com.arcsignalgames.cometfling).">
+  <title>Terms of Service — CometFling: Space Orbit Game | ArcSignal Games</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1026'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%234BE1FF' stroke-opacity='.45' stroke-width='1.5' stroke-dasharray='3 3'/%3E%3Cpath d='M25 7.5C20 8.2 15 11.4 11.5 16.5 15.5 14.5 19.6 12.1 25 7.5Z' fill='%234BE1FF'/%3E%3Ccircle cx='11.5' cy='17.5' r='4' fill='%23F5B942' stroke='%234BE1FF' stroke-width='1.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
+  <style>
+    :root {
+      --bg-deep: #0B1026;
+      --bg-surface: rgba(14, 22, 52, 0.84);
+      --bg-surface-strong: rgba(18, 28, 66, 0.94);
+      --bg-pill: rgba(75, 225, 255, 0.1);
+      --text-primary: #EDF4FF;
+      --text-secondary: #B8C9EA;
+      --text-muted: #93A7D1;
+      --cyan: #4BE1FF;
+      --blue: #2B7FFF;
+      --emerald: #2ED47A;
+      --amber: #F5B942;
+      --border-subtle: rgba(75, 225, 255, 0.24);
+      --border-strong: rgba(75, 225, 255, 0.48);
+      --font-display: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --radius-lg: 1.125rem;
+      --radius-md: 0.75rem;
+      --radius-pill: 1rem;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100vh;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(43, 127, 255, 0.22), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 90% 18%, rgba(75, 225, 255, 0.14), transparent 60%),
+        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(46, 212, 122, 0.08), transparent 65%),
+        linear-gradient(rgba(75, 225, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(75, 225, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 3rem 3rem, 3rem 3rem;
+      background-attachment: scroll;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      padding: 0.65rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: var(--cyan);
+      color: #061024;
+      font-family: var(--font-display);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 3px;
+    }
+
+    .page-shell {
+      max-inline-size: 56rem;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      padding-block: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .hero-card {
+      position: relative;
+      padding: clamp(1.25rem, 3.5vw, 2.25rem);
+      margin-block-end: 1.5rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(20, 32, 74, 0.92), rgba(11, 16, 38, 0.92));
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        0 18px 48px rgba(4, 8, 24, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      margin-block-end: 1rem;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 3rem;
+      block-size: 3rem;
+      flex-shrink: 0;
+      border-radius: var(--radius-md);
+      background: radial-gradient(circle at 35% 35%, rgba(75, 225, 255, 0.25), rgba(43, 127, 255, 0.18));
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 0 22px rgba(75, 225, 255, 0.22);
+    }
+
+    .brand-kicker {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .pkg-id {
+      display: inline-block;
+      margin-block-start: 0.2rem;
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      overflow-wrap: anywhere;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 1.3rem + 1.8vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      color: #FFFFFF;
+      text-wrap: balance;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 1.05rem + 0.65vw, 1.45rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      text-wrap: balance;
+    }
+
+    h3 {
+      margin: 1.35rem 0 0.5rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.02rem, 0.98rem + 0.25vw, 1.15rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-primary);
+      text-wrap: balance;
+    }
+
+    p,
+    li {
+      max-inline-size: 65ch;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    p:last-child {
+      margin-block-end: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 1rem;
+      padding-inline-start: 1.35rem;
+    }
+
+    li {
+      margin-block-end: 0.5rem;
+    }
+
+    li:last-child {
+      margin-block-end: 0;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.12em 0.38em;
+      border-radius: 0.35rem;
+      background: rgba(75, 225, 255, 0.1);
+      color: var(--cyan);
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: #9EEFFF;
+    }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-block-start: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--bg-pill);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .badge--emerald {
+      background: rgba(46, 212, 122, 0.12);
+      border-color: rgba(46, 212, 122, 0.38);
+      color: #9DF2C2;
+    }
+
+    .badge--amber {
+      background: rgba(245, 185, 66, 0.12);
+      border-color: rgba(245, 185, 66, 0.38);
+      color: #FDE09E;
+    }
+
+    .toc-nav {
+      margin-block-end: 1.5rem;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .toc-title {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.85rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      max-inline-size: none;
+    }
+
+    .toc-list li {
+      margin: 0;
+      max-inline-size: none;
+    }
+
+    .toc-list a {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-md);
+      background: rgba(43, 127, 255, 0.12);
+      border: 1px solid rgba(75, 225, 255, 0.18);
+      font-size: 0.88rem;
+      text-decoration: none;
+    }
+
+    .toc-list a:hover {
+      background: rgba(75, 225, 255, 0.16);
+      border-color: var(--border-strong);
+    }
+
+    .policy-card {
+      padding: clamp(1.2rem, 3vw, 1.85rem);
+      margin-block-end: 1.25rem;
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      box-shadow:
+        0 10px 30px rgba(4, 8, 24, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .callout {
+      margin-block: 1rem;
+      padding: 0.95rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: rgba(245, 185, 66, 0.1);
+      border: 1px solid rgba(245, 185, 66, 0.35);
+      border-inline-start: 4px solid var(--amber);
+    }
+
+    .callout--emerald {
+      background: rgba(46, 212, 122, 0.1);
+      border-color: rgba(46, 212, 122, 0.35);
+      border-inline-start-color: var(--emerald);
+    }
+
+    .callout p {
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      padding: 1.1rem 1.25rem;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(43, 127, 255, 0.16), rgba(75, 225, 255, 0.08));
+      border: 1px solid var(--border-strong);
+    }
+
+    .contact-box dl {
+      margin: 0;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.75rem;
+      align-items: baseline;
+    }
+
+    .contact-row dt {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      min-inline-size: 8.5rem;
+    }
+
+    .contact-row dd {
+      margin: 0;
+      color: var(--text-primary);
+      overflow-wrap: anywhere;
+    }
+
+    .site-footer {
+      margin-block-start: 1.75rem;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid var(--border-subtle);
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .site-footer p {
+      margin-inline: auto;
+      color: var(--text-muted);
+    }
+
+    @media (forced-colors: active) {
+      .hero-card,
+      .toc-nav,
+      .policy-card,
+      .callout,
+      .contact-box,
+      .badge {
+        border: 1px solid CanvasText;
+        background: Canvas;
+        box-shadow: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111827;
+      }
+
+      .hero-card,
+      .toc-nav,
+      .policy-card,
+      .callout,
+      .contact-box {
+        background: #FFFFFF;
+        color: #111827;
+        border: 1px solid #CBD5E1;
+        box-shadow: none;
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      li,
+      strong,
+      .badge,
+      .contact-row dd {
+        color: #111827;
+      }
+
+      a {
+        color: #0369A1;
+      }
+
+      .toc-nav,
+      .skip-link {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="page-shell">
+    <header class="hero-card">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="12" stroke="#4BE1FF" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="3 3" />
+            <path d="M25.5 7.5C20.5 8.2 15.2 11.4 11.5 16.5C15.5 14.5 19.6 12.1 25.5 7.5Z" fill="#4BE1FF" />
+            <circle cx="11.5" cy="17.5" r="4.2" fill="#F5B942" stroke="#4BE1FF" stroke-width="1.4" />
+          </svg>
+        </div>
+        <div>
+          <p class="brand-kicker">ArcSignal Games</p>
+          <span class="pkg-id">com.arcsignalgames.cometfling</span>
+        </div>
+      </div>
+
+      <h1>Terms of Service for CometFling: Space Orbit Game</h1>
+      <p>
+        These Terms of Service ("Terms") govern your download and use of
+        <strong>CometFling: Space Orbit Game</strong>, developed and published by <strong>ArcSignal Games</strong> ("we", "our", or "us").
+      </p>
+
+      <div class="meta-badges">
+        <span class="badge badge--emerald">Effective Date: December 17, 2026</span>
+        <span class="badge">Platform: Android (Google Play)</span>
+        <span class="badge badge--amber">Related: <a href="privacy.html">Privacy Policy</a></span>
+      </div>
+    </header>
+
+    <nav class="toc-nav" aria-label="Terms of Service sections">
+      <p class="toc-title">Quick Navigation</p>
+      <ul class="toc-list">
+        <li><a href="#acceptance">Acceptance</a></li>
+        <li><a href="#license">License &amp; IP</a></li>
+        <li><a href="#purchases">Virtual Items &amp; IAP</a></li>
+        <li><a href="#ads">Advertisements</a></li>
+        <li><a href="#fair-play">Play Games &amp; Fair Play</a></li>
+        <li><a href="#updates">Updates &amp; Availability</a></li>
+        <li><a href="#liability">Warranties &amp; Liability</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content">
+      <section id="acceptance" class="policy-card" aria-labelledby="acceptance-heading">
+        <h2 id="acceptance-heading">1. Acceptance of Terms &amp; Eligibility</h2>
+        <p>
+          By installing, accessing, or playing <strong>CometFling: Space Orbit Game</strong>, you agree to be bound by these Terms
+          and acknowledge our <a href="privacy.html">Privacy Policy</a>. If you do not agree to these Terms, please uninstall and
+          do not use the application.
+        </p>
+        <p>
+          You must meet the minimum legal age required to agree to digital service terms in your jurisdiction, or have the review
+          and permission of a parent or legal guardian, before making in-app purchases or enabling online features.
+        </p>
+      </section>
+
+      <section id="license" class="policy-card" aria-labelledby="license-heading">
+        <h2 id="license-heading">2. License &amp; Intellectual Property</h2>
+        <p>
+          Subject to your compliance with these Terms, <strong>ArcSignal Games</strong> grants you a limited, personal, non-exclusive,
+          non-transferable, non-sublicensable, and revocable license to install and run <strong>CometFling: Space Orbit Game</strong>
+          on compatible Android devices solely for your personal, non-commercial entertainment.
+        </p>
+        <ul>
+          <li>All game software, mechanics, visual artwork, logos, sound effects, music, text, and trademarks remain the exclusive property of ArcSignal Games or its licensors.</li>
+          <li>You may not copy, modify, reverse engineer, decompile, redistribute, sell, or create derivative works from the game except where explicitly permitted by mandatory law.</li>
+        </ul>
+      </section>
+
+      <section id="purchases" class="policy-card" aria-labelledby="purchases-heading">
+        <h2 id="purchases-heading">3. Virtual Items &amp; In-App Purchases</h2>
+        <p>
+          <strong>CometFling: Space Orbit Game</strong> offers optional in-app purchases processed through
+          <strong>Google Play Billing</strong>, such as one-time permanent upgrades (for example, <em>Cosmic Starter Pack</em>,
+          <em>Ad-Free Orbit</em> / Remove Ads, and <em>2x Gem Magnet</em>) and consumable in-game gem packs, as well as virtual
+          cosmetics and upgrades unlocked through gameplay.
+        </p>
+        <ul>
+          <li>
+            <strong>No real-world cash value:</strong> Virtual gems, skins, trails, and upgrades are licensed in-game digital content
+            only. They have no monetary value outside the game and cannot be transferred, traded, sold, or redeemed for real currency.
+          </li>
+          <li>
+            <strong>Payment &amp; refunds:</strong> All billing, taxes, payment verification, and refund requests are handled by
+            Google Play in accordance with the <a href="https://play.google.com/intl/ALL_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>
+            and Google Play's refund policies. If you experience a billing error or uncredited purchase, contact us or submit a request via Google Play Help.
+          </li>
+          <li>
+            <strong>Ad-removal scope:</strong> Purchasing ad-removal products disables forced interstitial ads between runs; optional
+            rewarded video ads remain strictly voluntary if you choose to watch them for revives or bonus gems.
+          </li>
+        </ul>
+
+        <div class="callout callout--emerald">
+          <p>
+            <strong>Statutory Consumer Rights:</strong> Nothing in these Terms limits or excludes any mandatory consumer protection,
+            cancellation, or warranty rights you are entitled to under the laws of your country of residence (including the EEA and UK).
+          </p>
+        </div>
+      </section>
+
+      <section id="ads" class="policy-card" aria-labelledby="ads-heading">
+        <h2 id="ads-heading">4. Third-Party Advertisements</h2>
+        <p>
+          The free-to-play experience includes third-party advertisements served via <strong>Google AdMob</strong> (including periodic
+          interstitial ads unless removed via purchase, and optional rewarded video ads you intentionally opt into). Where required by
+          law (such as in the EEA, UK, and Switzerland), consent preferences are presented through Google's User Messaging Platform (UMP).
+          ArcSignal Games is not responsible for the content or external products promoted in third-party advertisements.
+        </p>
+      </section>
+
+      <section id="fair-play" class="policy-card" aria-labelledby="fair-play-heading">
+        <h2 id="fair-play-heading">5. Google Play Games &amp; Fair Play Rules</h2>
+        <p>
+          You may optionally sign in using <strong>Google Play Games Services</strong> to sync cloud saves, compete on all-time
+          and daily run leaderboards, and unlock achievements. Use of Play Games is also subject to Google's terms.
+        </p>
+        <ul>
+          <li>You agree not to use cheats, bots, automation scripts, modified/cracked builds, memory editors, or exploits to manipulate scores, leaderboards, currency balances, or purchases.</li>
+          <li>We reserve the right to disqualify suspicious scores, reset tampered progress, or restrict access to leaderboard features if unfair play or tampering is detected.</li>
+          <li>You can manage or delete your Play Games profile and cloud save data at any time as outlined in Section 4 of our <a href="privacy.html#retention">Privacy Policy</a>.</li>
+        </ul>
+      </section>
+
+      <section id="updates" class="policy-card" aria-labelledby="updates-heading">
+        <h2 id="updates-heading">6. Updates, Changes &amp; Availability</h2>
+        <p>
+          We may update, patch, rebalance, modify, or discontinue features of <strong>CometFling: Space Orbit Game</strong> (including
+          gameplay tuning, virtual item pricing, daily challenges, or online leaderboard integrations) at any time to improve stability,
+          security, or gameplay balance. Offline gameplay data is stored locally on your device and may be lost if you uninstall the
+          game or clear app storage without cloud sync enabled.
+        </p>
+      </section>
+
+      <section id="liability" class="policy-card" aria-labelledby="liability-heading">
+        <h2 id="liability-heading">7. Disclaimers, Liability &amp; Termination</h2>
+        <p>
+          To the fullest extent permitted by applicable law, <strong>CometFling: Space Orbit Game</strong> is provided on an
+          <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind regarding uninterrupted
+          availability, error-free operation, or fitness for a particular purpose.
+        </p>
+        <p>
+          To the maximum extent permitted by law, ArcSignal Games will not be liable for any indirect, incidental, special, or
+          consequential damages arising from your use of or inability to use the game. Nothing in these Terms excludes liability
+          that cannot legally be excluded, such as statutory consumer protections or liability caused by gross negligence or willful misconduct.
+        </p>
+        <p>
+          You may stop using the game at any time by uninstalling it. We may suspend or terminate access if you materially breach these Terms.
+          We may also revise these Terms from time to time by updating the Effective Date on this page.
+        </p>
+      </section>
+
+      <section id="contact" class="policy-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">8. Contact Information</h2>
+        <p>
+          If you have questions about these Terms of Service, in-app purchases, or fair-play inquiries, please contact:
+        </p>
+
+        <div class="contact-box">
+          <dl>
+            <div class="contact-row">
+              <dt>Developer / Trader</dt>
+              <dd>ArcSignal Games</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Application</dt>
+              <dd>CometFling: Space Orbit Game (<code>com.arcsignalgames.cometfling</code>)</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Support Email</dt>
+              <dd><a href="mailto:arcsignalgames@gmail.com">arcsignalgames@gmail.com</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Privacy Policy</dt>
+              <dd><a href="privacy.html">privacy.html</a></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 ArcSignal Games &middot; CometFling: Space Orbit Game</p>
+    </footer>
+  </div>
+</body>
+</html>
